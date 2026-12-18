@@ -249,7 +249,7 @@ function pintarPortada(pestana = "entrar") {
       <label>Clave única</label><input id="c" type="password">
       <div style="margin-top:1rem"><button class="btn durazno" id="ir">Entrar como creadora</button></div><div id="msg"></div>
       <details style="margin-top:1.2rem"><summary style="cursor:pointer;font-weight:700">Generar huella de una clave nueva</summary>
-        <p style="font-size:.9rem">Escribe tu nueva clave, copia la huella y pégala en <code>js/config.js</code> (campo <code>huellaClaveCreadora</code>).</p>
+        <p style="font-size:.9rem">Escribe tu nueva clave, copia la huella y pégala en <code>config.js</code> (campo <code>huellaClaveCreadora</code>).</p>
         <input id="nueva" type="text" placeholder="Nueva clave"><button class="btn chico" id="gen" style="margin-top:.5rem">Generar</button>
         <textarea id="huella" readonly style="min-height:70px;margin-top:.5rem;font-size:.8rem"></textarea>
       </details>`;
